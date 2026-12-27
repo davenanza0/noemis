@@ -1,0 +1,113 @@
+﻿NOEMIS · AZ Comunications · Call Center
+CREDENCIAIS DE ACESSO (CONFIDENCIAL)
+
+O ID serve apenas para recuperar a palavra-passe.
+
+==============================================================================
+DIRECTOR DE OPERAÇÕES
+==============================================================================
+Nome                    Utilizador              Palavra-passe       ID
+------------------------------------------------------------------------------
+Armando Macamo          armando.macamo          Zavala#349          x9c3wexw
+
+==============================================================================
+ASSISTENTE DO DIRECTOR DE OPERAÇÕES
+==============================================================================
+Nome                    Utilizador              Palavra-passe       ID
+------------------------------------------------------------------------------
+Yolanda Sitoe           yolanda.sitoe           Lichinga#649        ndv5ktax
+
+==============================================================================
+SUPERVISOR
+==============================================================================
+Nome                    Utilizador              Palavra-passe       ID
+------------------------------------------------------------------------------
+Nelson Mucavele         nelson.mucavele         Capulana@299        jdh59k77
+
+==============================================================================
+EQUIPA ÍNDICO
+==============================================================================
+Nome                    Utilizador              Palavra-passe       ID
+------------------------------------------------------------------------------
+Marta Nhantumbo         marta.nhantumbo         Mafurra#553         e9dh2xsr
+Amélia Uamusse          amelia.uamusse          Macaneta!182        w4kzj64n
+Bruno Macie             bruno.macie             Angoche@998         n72njdb9
+Cátia Zandamela         catia.zandamela         Pemba!162           7arqz8dv
+Dércio Muianga          dercio.muianga          Sofala@738          zgg5tgye
+Elisa Chongo            elisa.chongo            Niassa!729          tbtqkxgz
+Faustino Bila           faustino.bila           Tofo!522            rtz3g56y
+Graça Manhiça           graca.manhica           Chidenguele@301     s8z4vm8b
+Isabel Nhantave         isabel.nhantave         Xitique#497         2bqp2f6n
+Jacinto Mabote          jacinto.mabote          Matapa!519          kqtevr3s
+Lurdes Chilaúle         lurdes.chilaule         Marrabenta!648      txa6mfvp
+Mateus Sitoe            mateus.sitoe            Pemba#309           3wpyhf2h
+Neusa Cuambe            neusa.cuambe            Chidenguele#182     ww4nmuwb
+(Team Leader: Marta Nhantumbo)
+
+==============================================================================
+EQUIPA ZAMBEZE
+==============================================================================
+Nome                    Utilizador              Palavra-passe       ID
+------------------------------------------------------------------------------
+Carlos Mondlane         carlos.mondlane         Chamussa!835        cxzj5cg6
+Hélder Cumbe            helder.cumbe            Gorongosa@564       a255vahj
+Inês Machava            ines.machava            Matapa@309          5gv7wq54
+Júlio Massingue         julio.massingue         Namaacha@360        5ue4k3a9
+Kátia Novela            katia.novela            Quirimba!612        85av3xrz
+Lino Manjate            lino.manjate            Mucapata@932        xascb6rf
+Mércia Tivane           mercia.tivane           Manica!353          t2avyxph
+Nádia Cuna              nadia.cuna              Inhaca@868          cfhhnvym
+Orlando Muchanga        orlando.muchanga        Zavala#838          bdd8mgjn
+Palmira Nhampossa       palmira.nhampossa       Savana@810          acb6nntn
+Reginaldo Tivane        reginaldo.tivane        Timbila@643         nxk3bwsq
+Suraia Abdula           suraia.abdula           Bazaruto!542        msawxtvd
+Tomás Guebe             tomas.guebe             Macaneta!771        xny82nnm
+(Team Leader: Carlos Mondlane)
+
+==============================================================================
+EQUIPA LIMPOPO
+==============================================================================
+Nome                    Utilizador              Palavra-passe       ID
+------------------------------------------------------------------------------
+Joana Cossa             joana.cossa             Vilankulo@131       2fsj5gqr
+Osvaldo Fumo            osvaldo.fumo            Ximoko@598          daabftp7
+Paula Guambe            paula.guambe            Maningue!996        u6pqejgq
+Quitéria Langa          quiteria.langa          Coqueiro@275        26q7y93p
+Rafael Tembe            rafael.tembe            Timbila@289         2ybwb73g
+Sheila Matsinhe         sheila.matsinhe         Canho!989           f5v65jbt
+Telma Nhaca             telma.nhaca             Xitique!350         9umbxd53
+Valter Mabunda          valter.mabunda          Embondeiro!388      tmyduj7b
+Anselmo Macaringue      anselmo.macaringue      Nampula#123         7zvfummc
+Cristina Mahumane       cristina.mahumane       Namaacha!912        f3cwv7u3
+Domingos Vilanculos     domingos.vilanculos     Chamussa@562        e272h53g
+Esperança Muthemba      esperanca.muthemba      Vilankulo@430       dgp5nscj
+Fernando Zitha          fernando.zitha          Canho#494           eyfuszf4
+(Team Leader: Joana Cossa)
+
+==============================================================================
+EQUIPA ROVUMA
+==============================================================================
+Nome                    Utilizador              Palavra-passe       ID
+------------------------------------------------------------------------------
+Edson Chissano          edson.chissano          Cajueiro#767        f3ae8vnt
+Benilde Sambo           benilde.sambo           Baoba#948           mzzas729
+Celso Matusse           celso.matusse           Savana@439          3kn45v56
+Dulce Macuácua          dulce.macuacua          Nampula#989         ppr286h9
+Ernesto Chaúque         ernesto.chauque         Bazaruto#266        dz5nbtgw
+Felizarda Mondjane      felizarda.mondjane      Marrabenta@743      k5nqj85n
+Gilberto Zunguze        gilberto.zunguze        Gurue!796           bxynfjs9
+Hortência Bucuane       hortencia.bucuane       Makwayela@517       jxe3zu6s
+Ivânia Mondlane         ivania.mondlane         Matapa#264          d9jmsuav
+Leonel Nhambe           leonel.nhambe           Marrabenta!276      kxpwka28
+Otília Massango         otilia.massango         Pemba#100           z62t8cjd
+Samuel Buque            samuel.buque            Chidenguele@317     pk7smfs2
+Zaida Ossufo            zaida.ossufo            Maningue@539        x63nhxsx
+(Team Leader: Edson Chissano)
+
+REGRAS DE CONVERSA
+- O Operador fala com o seu Team Leader. Só fala com outro Team Leader se o seu o autorizar.
+- O Team Leader fala com a sua equipa, com os outros Team Leaders e com o Supervisor.
+- O Supervisor fala com o Director de Operações, o Assistente e as equipas.
+- Quando a Direcção ou o Supervisor escrevem a um Operador, este só responde se a resposta for activada.
+
+Autorizações já activas: Cátia Zandamela (Carlos), Hélder Cumbe (Marta e Joana), Telma Nhaca (Edson).
